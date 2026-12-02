@@ -90,6 +90,8 @@ Papers <BR>
  Seminars: <BR> 
 </H2>
 
+https://templemathematics.us/events/seminar/philadelphia-area-number-theory-seminar?event_year=389
+<li> <A HREF="https://templemathematics.us/events/seminar/philadelphia-area-number-theory-seminar?event_year=389"> Philadelphia Area Number Theory Seminar</A><BR>
 <li> <A HREF="https://bkadets.github.io/Lunch%20Seminar,%20Spring%202024.html"> Lunch seminar on Transcendental Number Theory</A> (Spring 2024)<BR>
 <li> <A HREF="https://bkadets.github.io/Lunch%20Seminar,%20Fall%202023.html"> Lunch seminar on explicit methods in number theory</A> (Fall 2023)<BR>
 <li> <A HREF="HondaTate.html"> Honda-Tate and applications seminar (Spring 2023) </A><BR>
